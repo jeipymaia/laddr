@@ -1,0 +1,5 @@
+{
+  "name": "laddr",
+  "owner": { "name": "laddr" },
+  "plugins": [{ "name": "laddr", "source": "./", "description": "model ladder: sonnet for everyday work, opus only for the hard parts" }]
+}

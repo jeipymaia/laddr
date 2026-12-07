@@ -1,0 +1,6 @@
+{
+  "name": "laddr",
+  "version": "0.1.0",
+  "description": "model ladder: sonnet for everyday work, opus only for the hard parts",
+  "types": "./types/index.d.ts"
+}

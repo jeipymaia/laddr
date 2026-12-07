@@ -1,0 +1,2 @@
+// A logo do laddr (assets/logo.svg) inline, pro painel e o board.
+export const LOGO_SVG = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" role=\"img\" aria-label=\"laddr\">\n  <rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#1c1c1e\"/>\n  <g stroke=\"#e8e8ea\" stroke-width=\"4.5\" stroke-linecap=\"round\" fill=\"none\">\n    <path d=\"M22 12 L19 52\"/>\n    <path d=\"M42 12 L45 52\"/>\n    <path d=\"M21.4 22 H42.6\" stroke=\"#b8b8bc\"/>\n    <path d=\"M20.7 32 H43.3\"/>\n    <path d=\"M20 42 H44\" stroke=\"#b8b8bc\"/>\n  </g>\n</svg>"
